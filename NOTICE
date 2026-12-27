@@ -1,0 +1,34 @@
+Bosphor AI OS image. What is in it, and under which license:
+
+  /boot/bosphor-kernel      Asterinas 532d5ac with docs/patches, MPL-2.0
+                            https://github.com/asterinas/asterinas
+  aibusd, aibus-mcp, bosphor-*, /init, /usr/lib/bosphor
+                            Bosphor AI OS, a test version. Copyright 2026 the authors of Bosphor AI OS. You may
+                            download and run it, and pass this image on unchanged, free of charge. All other rights
+                            are reserved. They contain glibc (LGPL-2.1): for your own use you may link them with
+                            another glibc, and reverse engineer them to debug that. There is no warranty
+  in bosphor-ui             outlines of two fonts, letters chosen and format changed:
+                            Open Sans, Apache-2.0: OPEN-SANS-LICENSE.txt beside this file
+                            Source Code Pro, SIL OFL 1.1: SOURCE-CODE-PRO-LICENSE.txt beside this file
+  /usr/share/bosphor/store-catalog.json
+                            a list with the names, versions and licenses of programs of others. None of them is in
+                            this image. The names are trademarks of their owners; all icons are drawings of ours
+  /bin/busybox              BusyBox 1.38.0 as built by Alpine Linux 3.25.1, GPL-2.0-only
+                            https://busybox.net, https://git.alpinelinux.org/aports/tree/main/busybox?h=3.25-stable
+  /lib/ld-musl-x86_64.so.1  musl as built by Alpine Linux 3.25.1, MIT
+  /bin/e2fsck and its libraries
+                            e2fsprogs 1.47.0, util-linux and glibc as packaged by Ubuntu 24.04, GPL-2.0, LGPL-2.1,
+                            https://packages.ubuntu.com/noble/e2fsprogs
+  /usr/bin/curl and its libraries
+                            curl 8.5.0 (curl license), OpenSSL 3.0.13 (Apache-2.0), and the libraries that Ubuntu 24.04
+                            builds it with: glibc, GnuTLS, Nettle, GMP, libssh, libidn2, libunistring, librtmp
+                            (LGPL), Kerberos, nghttp2, brotli, zstd, zlib (MIT, BSD), OpenLDAP, Cyrus SASL, p11-kit,
+                            https://packages.ubuntu.com/noble/curl
+  /etc/ssl/certs/ca-certificates.crt
+                            certificate authorities as chosen by Mozilla, packaged by Ubuntu 24.04, MPL-2.0
+  GRUB (EFI loader)         GRUB as packaged in the Asterinas development image, GPL-3.0-or-later
+
+The texts of the licenses: THIRD-PARTY-LICENSES.txt beside this file.
+The sources of the kernel, BusyBox, GRUB and the Ubuntu packages, and the object files of our programs, are in
+bosphor-os-sources.tar beside this image at https://github.com/timofeikolesnichenko/bosphor-os-releases/releases
+Whoever passes this image on must pass them on too, or say where they are.
